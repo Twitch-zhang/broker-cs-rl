@@ -1,0 +1,41 @@
+# Qwen2.5-1.5B 多轮 GRPO（标准版：k3 KL + 整局拼接单次前向 + 梯度累积）。
+# 采样预算对齐：200 轮 × 8 任务 × 8 局 = 12,800 局。
+mode: traj
+model: outputs/qwen/sft
+output_dir: outputs/qwen/grpo_traj
+data_dir: data/v2
+prompt_style: full
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+gradient_checkpointing: true
+attn_implementation: sdpa
+
+iterations: 200
+batch_groups: 8
+group_size: 8
+temperature: 1.0
+max_new_tokens: 256
+max_steps: 20
+gen_batch_size: 32
+
+lr: 1.0e-5
+ppo_epochs: 1
+minibatch_size: 4
+grad_accum_steps: 4
+clip_eps: 0.2
+kl_beta: 0.02
+kl_type: k3
+pack_trajectory: true
+adv_norm: std
+adv_min_std: 0.05
+loss_agg: token_mean
+grad_clip: 1.0
+
+eval_every: 20
+eval_tasks: 200
+seed: 0

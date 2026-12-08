@@ -1,0 +1,11 @@
+微型模型已创建 -> outputs/tiny/base  词表 3058，参数量 4.98M
+抄写预训练  step=0  digit_acc=0.000
+抄写预训练  step=250  loss=2.3291  digit_acc=0.090  synthetic_digit_acc=0.151
+抄写预训练  step=500  loss=1.0368  digit_acc=0.183  synthetic_digit_acc=0.249
+抄写预训练  step=750  loss=1.0820  digit_acc=0.461  synthetic_digit_acc=0.378
+抄写预训练  step=1000  loss=1.0066  digit_acc=0.694  synthetic_digit_acc=0.501
+抄写预训练  step=1250  loss=0.7909  digit_acc=0.763  synthetic_digit_acc=0.585
+抄写预训练  step=1500  loss=0.6366  digit_acc=0.833  synthetic_digit_acc=0.641
+抄写预训练  step=1750  loss=0.5518  digit_acc=0.867  synthetic_digit_acc=0.685
+抄写预训练  step=2000  loss=0.5024  digit_acc=0.873  synthetic_digit_acc=0.688
+抄写预训练完成：2000 步，留出片段上的数字抄写准确率 87.3%

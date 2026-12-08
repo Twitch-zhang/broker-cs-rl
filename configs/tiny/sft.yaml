@@ -1,0 +1,21 @@
+# 微型模型的监督微调。model 指向 make-tiny（含抄写预训练）的产出。
+model: outputs/tiny/base
+output_dir: outputs/tiny/sft
+data_dir: data/v1
+prompt_style: compact      # 微型模型没有预训练知识，读不懂规程，只给会话上下文
+device: cpu                # 微型模型的整条链路只在 CPU 上验证过；auto 在 Mac 上会选 MPS，未测试
+
+epochs: 10
+batch_size: 16
+lr: 1.0e-3                 # 从零训练的小模型可以用较大的学习率
+weight_decay: 0.01
+warmup_ratio: 0.05
+grad_clip: 1.0
+max_length: 1536           # 超过这个长度的会话直接丢弃，不截断
+
+max_new_tokens: 160
+max_steps: 20              # 评测时每局最多允许的动作数
+eval_tasks: 100
+eval_every_epochs: 2
+log_every: 50
+seed: 0

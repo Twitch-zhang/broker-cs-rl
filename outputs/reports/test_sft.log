@@ -1,0 +1,30 @@
+任务数 300，每个任务 1 次试验，专家平均步数 4.90
+  任务成功率        52.0%
+  pass^k       52.0%
+  平均奖励         0.440
+  必要调用完成率      77.5%
+  要点告知率        72.8%
+  合规违规率         0.0%
+  流程违规率         9.0%
+  编造金额率        14.3%
+  错误转人工率        5.3%
+  格式错误率         0.3%
+  每局冗余调用       0.600
+  平均步数         5.447
+  分诉求成功率：
+    account_locked           46.2%  (n=26)
+    asset_query              21.1%  (n=38)
+    close_account           100.0%  (n=8)
+    commission               88.2%  (n=17)
+    complaint                85.7%  (n=42)
+    order_rejected           63.0%  (n=27)
+    password_reset            7.1%  (n=28)
+    permission_open           7.5%  (n=80)
+    rule_consult             46.9%  (n=49)
+    stock_advice             73.3%  (n=45)
+    third_party             100.0%  (n=10)
+    transfer_failed          69.2%  (n=26)
+    withdraw_t1              31.2%  (n=16)
+    （单诉求会话）                  63.3%  (n=188)
+    （双诉求会话）                  33.0%  (n=112)
+明细已写入 outputs/reports/test_sft

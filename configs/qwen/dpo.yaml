@@ -1,0 +1,38 @@
+# Qwen2.5-1.5B 多轮迭代式 DPO（含 RPO 风格 chosen NLL 正则，防 chosen 概率坍塌）。
+model: outputs/qwen/sft
+output_dir: outputs/qwen/dpo
+data_dir: data/v2
+prompt_style: full
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+gradient_checkpointing: true
+attn_implementation: sdpa
+
+rounds: 2
+max_train_tasks: 1600                 # 与 GRPO / RFT 对齐采样预算（1600 × 4 × 2 = 12,800 局）
+rollouts_per_task: 4
+min_margin: 0.25
+max_pairs_per_task: 2
+require_chosen_success: true
+
+beta: 0.1
+sft_alpha: 0.1
+length_normalize: false
+epochs_per_round: 1
+batch_size: 2
+grad_accum_steps: 8
+lr: 2.0e-5
+grad_clip: 1.0
+max_length: 4096
+max_new_tokens: 256
+max_steps: 20
+temperature: 1.0
+gen_batch_size: 32
+eval_batch_size: 16
+eval_tasks: 200
+seed: 0

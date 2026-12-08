@@ -1,0 +1,34 @@
+# Qwen 的单步 GRPO（LoRA）。需要 GPU。超参数为起步值，未在真实 Qwen 权重上验证。
+mode: step
+model: outputs/qwen/sft               # SFT 产出的适配器目录；本阶段在其之上新建一个适配器
+output_dir: outputs/qwen/grpo_step
+data_dir: data/v1
+prompt_style: full
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.0                        # 强化学习阶段必须为 0，否则采样和更新时的概率对不上
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+iterations: 300
+batch_groups: 16
+group_size: 8
+temperature: 1.0
+max_new_tokens: 256
+gen_batch_size: 32
+
+lr: 1.0e-5
+ppo_epochs: 1
+minibatch_size: 8                     # 受显存限制；KL 项需要整个词表的分布，比较吃显存
+clip_eps: 0.2
+kl_beta: 0.02
+adv_norm: std
+adv_min_std: 0.05
+loss_agg: token_mean
+grad_clip: 1.0
+
+max_steps: 20
+eval_every: 25
+eval_tasks: 100
+seed: 0

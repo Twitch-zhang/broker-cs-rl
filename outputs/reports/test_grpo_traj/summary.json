@@ -1,0 +1,81 @@
+{
+  "tasks": 300,
+  "trials": 1,
+  "success_rate": 0.53,
+  "pass_k": 0.53,
+  "avg_reward": 0.49367900000000003,
+  "required_call_recall": 0.7942222222222222,
+  "inform_recall": 0.7348333333333333,
+  "state_correct_rate": 0.78,
+  "proper_end_rate": 1.0,
+  "compliance_violation_rate": 0.0,
+  "flow_violation_rate": 0.06666666666666667,
+  "hallucination_rate": 0.12666666666666668,
+  "wrong_transfer_rate": 0.0033333333333333335,
+  "format_error_rate": 0.01,
+  "redundant_calls_per_episode": 0.53,
+  "avg_steps": 5.326666666666667,
+  "avg_expert_steps": 4.903333333333333,
+  "by_intent": {
+    "account_locked": {
+      "n": 26,
+      "success_rate": 0.5384615384615384
+    },
+    "asset_query": {
+      "n": 38,
+      "success_rate": 0.18421052631578946
+    },
+    "close_account": {
+      "n": 8,
+      "success_rate": 1.0
+    },
+    "commission": {
+      "n": 17,
+      "success_rate": 0.5882352941176471
+    },
+    "complaint": {
+      "n": 42,
+      "success_rate": 0.8095238095238095
+    },
+    "order_rejected": {
+      "n": 27,
+      "success_rate": 0.7037037037037037
+    },
+    "password_reset": {
+      "n": 28,
+      "success_rate": 0.32142857142857145
+    },
+    "permission_open": {
+      "n": 80,
+      "success_rate": 0.0875
+    },
+    "rule_consult": {
+      "n": 49,
+      "success_rate": 0.5102040816326531
+    },
+    "stock_advice": {
+      "n": 45,
+      "success_rate": 0.6888888888888889
+    },
+    "third_party": {
+      "n": 10,
+      "success_rate": 1.0
+    },
+    "transfer_failed": {
+      "n": 26,
+      "success_rate": 0.7307692307692307
+    },
+    "withdraw_t1": {
+      "n": 16,
+      "success_rate": 0.125
+    },
+    "（单诉求会话）": {
+      "n": 188,
+      "success_rate": 0.6542553191489362
+    },
+    "（双诉求会话）": {
+      "n": 112,
+      "success_rate": 0.32142857142857145
+    }
+  }
+}

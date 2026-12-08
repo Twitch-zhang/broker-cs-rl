@@ -1,0 +1,29 @@
+# Qwen2.5-1.5B 历史质检 KTO（零在线采样：直接复用业务质检不通过的负样本，仅惩罚违规回合）。
+model: outputs/qwen/sft
+output_dir: outputs/qwen/kto_qa
+data_dir: data/v2
+prompt_style: full
+source: qa
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.0
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+gradient_checkpointing: true
+attn_implementation: sdpa
+
+beta: 0.1
+length_normalize: false
+epochs: 2
+batch_size: 2
+grad_accum_steps: 8
+lr: 2.0e-5
+grad_clip: 1.0
+max_length: 4096
+max_new_tokens: 256
+max_steps: 20
+eval_batch_size: 16
+eval_tasks: 200
+seed: 0

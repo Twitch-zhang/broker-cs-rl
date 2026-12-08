@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.env
+.idea/
+
+# 生成的数据与训练产物体积较大，按需重新生成
+data/*/
+outputs/*/
+!outputs/reports/

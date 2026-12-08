@@ -1,0 +1,16 @@
+{'vocab_size': 3058, 'parameters': 4982528}
+probe  step=100  loss=2.2233  digit_acc=0.902  elapsed=37s
+probe  step=200  loss=0.0995  digit_acc=0.986  elapsed=74s
+probe  step=300  loss=0.0493  digit_acc=0.993  elapsed=112s
+probe  step=400  loss=0.0166  digit_acc=0.999  elapsed=150s
+probe  step=500  loss=0.0074  digit_acc=1.000  elapsed=186s
+probe  step=600  loss=0.0007  digit_acc=1.000  elapsed=223s
+probe  step=700  loss=0.0004  digit_acc=1.000  elapsed=260s
+probe  step=800  loss=0.0003  digit_acc=1.000  elapsed=296s
+probe  step=900  loss=0.0003  digit_acc=1.000  elapsed=334s
+probe  step=1000  loss=0.0003  digit_acc=1.000  elapsed=376s
+probe  step=1100  loss=0.0002  digit_acc=1.000  elapsed=413s
+probe  step=1200  loss=0.0002  digit_acc=1.000  elapsed=451s
+probe  step=1300  loss=0.0002  digit_acc=1.000  elapsed=490s
+probe  step=1400  loss=0.0002  digit_acc=1.000  elapsed=528s
+probe  step=1500  loss=0.0002  digit_acc=1.000  elapsed=569s

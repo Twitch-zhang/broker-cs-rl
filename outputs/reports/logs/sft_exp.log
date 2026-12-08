@@ -1,0 +1,47 @@
+训练会话 2336（超长丢弃 0），验证会话 97，平均长度 415 token，设备 cpu
+phase=sft  step=50  epoch=0  loss=0.9977  lr=0.0010  elapsed_s=64.8000
+phase=sft  step=100  epoch=0  loss=0.2830  lr=0.0010  elapsed_s=126.4000
+phase=sft_epoch  step=146  epoch=0  val_loss=0.1559  elapsed_s=191.0000
+phase=sft  step=150  epoch=1  loss=0.1326  lr=0.0009  elapsed_s=202.3000
+phase=sft  step=200  epoch=1  loss=0.1338  lr=0.0008  elapsed_s=327.2000
+phase=sft  step=250  epoch=1  loss=0.1336  lr=0.0007  elapsed_s=435.2000
+phase=sft_epoch  step=292  epoch=1  val_loss=0.0930  val_success=0.2500  val_reward=0.1551  val_format_error=0.0700  elapsed_s=609.3000
+phase=sft  step=300  epoch=2  loss=0.0833  lr=0.0005  elapsed_s=619.8000
+phase=sft  step=350  epoch=2  loss=0.0752  lr=0.0004  elapsed_s=710.5000
+phase=sft  step=400  epoch=2  loss=0.0598  lr=0.0002  elapsed_s=770.0000
+phase=sft_epoch  step=438  epoch=2  val_loss=0.0603  elapsed_s=810.7000
+phase=sft  step=450  epoch=3  loss=0.0523  lr=0.0001  elapsed_s=823.7000
+phase=sft  step=500  epoch=3  loss=0.0462  lr=0.0001  elapsed_s=868.2000
+phase=sft  step=550  epoch=3  loss=0.0481  lr=0.0000  elapsed_s=914.9000
+phase=sft_epoch  step=584  epoch=3  val_loss=0.0531  val_success=0.3800  val_reward=0.3024  val_format_error=0.0600  elapsed_s=970.0000
+
+验证集（贪心解码）：
+任务数 100，每个任务 1 次试验，专家平均步数 4.86
+  任务成功率        38.0%
+  pass^k       38.0%
+  平均奖励         0.302
+  必要调用完成率      80.1%
+  要点告知率        56.2%
+  合规违规率         0.0%
+  流程违规率         3.0%
+  编造金额率        25.0%
+  错误转人工率        1.0%
+  格式错误率         6.0%
+  每局冗余调用       0.680
+  平均步数         5.350
+  分诉求成功率：
+    account_locked           45.5%  (n=11)
+    asset_query              18.5%  (n=27)
+    close_account           100.0%  (n=5)
+    commission               50.0%  (n=10)
+    complaint                38.5%  (n=13)
+    order_rejected           55.6%  (n=9)
+    password_reset            0.0%  (n=8)
+    permission_open           0.0%  (n=17)
+    rule_consult              0.0%  (n=15)
+    stock_advice             88.9%  (n=9)
+    third_party             100.0%  (n=2)
+    transfer_failed          28.6%  (n=7)
+    withdraw_t1              16.7%  (n=6)
+    （单诉求会话）                  54.1%  (n=61)
+    （双诉求会话）                  12.8%  (n=39)

@@ -1,0 +1,72 @@
+训练会话 2336（超长丢弃 0），验证会话 97，平均长度 415 token，设备 cpu
+`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+phase=sft  step=50  epoch=0  loss=4.8035  lr=0.0007  elapsed_s=29.4000
+phase=sft  step=100  epoch=0  loss=1.6889  lr=0.0010  elapsed_s=51.0000
+phase=sft_epoch  step=146  epoch=0  val_loss=1.2969  elapsed_s=76.3000
+phase=sft  step=150  epoch=1  loss=1.1632  lr=0.0010  elapsed_s=78.0000
+phase=sft  step=200  epoch=1  loss=1.1094  lr=0.0010  elapsed_s=103.7000
+phase=sft  step=250  epoch=1  loss=0.9636  lr=0.0010  elapsed_s=129.5000
+phase=sft_epoch  step=292  epoch=1  val_loss=0.8245  val_success=0.0900  val_reward=-0.0339  val_format_error=0.7800  elapsed_s=179.9000
+phase=sft  step=300  epoch=2  loss=0.7501  lr=0.0009  elapsed_s=186.7000
+phase=sft  step=350  epoch=2  loss=0.6977  lr=0.0009  elapsed_s=232.3000
+phase=sft  step=400  epoch=2  loss=0.6136  lr=0.0009  elapsed_s=261.9000
+phase=sft_epoch  step=438  epoch=2  val_loss=0.5170  elapsed_s=291.3000
+phase=sft  step=450  epoch=3  loss=0.5494  lr=0.0008  elapsed_s=302.1000
+phase=sft  step=500  epoch=3  loss=0.4594  lr=0.0008  elapsed_s=344.1000
+phase=sft  step=550  epoch=3  loss=0.4193  lr=0.0007  elapsed_s=382.5000
+phase=sft_epoch  step=584  epoch=3  val_loss=0.4388  val_success=0.0900  val_reward=-0.0071  val_format_error=0.6800  elapsed_s=442.0000
+phase=sft  step=600  epoch=4  loss=0.3374  lr=0.0007  elapsed_s=450.6000
+phase=sft  step=650  epoch=4  loss=0.3798  lr=0.0006  elapsed_s=486.5000
+phase=sft  step=700  epoch=4  loss=0.3600  lr=0.0006  elapsed_s=520.4000
+phase=sft_epoch  step=730  epoch=4  val_loss=0.3314  elapsed_s=543.4000
+phase=sft  step=750  epoch=5  loss=0.2829  lr=0.0005  elapsed_s=557.8000
+phase=sft  step=800  epoch=5  loss=0.2983  lr=0.0005  elapsed_s=589.8000
+phase=sft  step=850  epoch=5  loss=0.2801  lr=0.0004  elapsed_s=621.8000
+phase=sft_epoch  step=876  epoch=5  val_loss=0.2838  val_success=0.1900  val_reward=0.0875  val_format_error=0.5200  elapsed_s=673.4000
+phase=sft  step=900  epoch=6  loss=0.2302  lr=0.0004  elapsed_s=689.7000
+phase=sft  step=950  epoch=6  loss=0.2466  lr=0.0003  elapsed_s=721.4000
+phase=sft  step=1000  epoch=6  loss=0.2575  lr=0.0002  elapsed_s=752.0000
+phase=sft_epoch  step=1022  epoch=6  val_loss=0.2579  elapsed_s=772.6000
+phase=sft  step=1050  epoch=7  loss=0.2354  lr=0.0002  elapsed_s=790.9000
+phase=sft  step=1100  epoch=7  loss=0.2135  lr=0.0002  elapsed_s=830.1000
+phase=sft  step=1150  epoch=7  loss=0.2289  lr=0.0001  elapsed_s=865.9000
+phase=sft_epoch  step=1168  epoch=7  val_loss=0.2462  val_success=0.2100  val_reward=0.1240  val_format_error=0.4600  elapsed_s=910.6000
+phase=sft  step=1200  epoch=8  loss=0.1992  lr=0.0001  elapsed_s=932.6000
+phase=sft  step=1250  epoch=8  loss=0.2144  lr=0.0001  elapsed_s=967.0000
+phase=sft  step=1300  epoch=8  loss=0.2052  lr=0.0000  elapsed_s=1001.4000
+phase=sft_epoch  step=1314  epoch=8  val_loss=0.2410  elapsed_s=1014.4000
+phase=sft  step=1350  epoch=9  loss=0.2116  lr=0.0000  elapsed_s=1037.4000
+phase=sft  step=1400  epoch=9  loss=0.1939  lr=0.0000  elapsed_s=1067.6000
+phase=sft  step=1450  epoch=9  loss=0.1888  lr=0.0000  elapsed_s=1103.8000
+phase=sft_epoch  step=1460  epoch=9  val_loss=0.2393  val_success=0.2100  val_reward=0.1276  val_format_error=0.4500  elapsed_s=1150.3000
+
+验证集（贪心解码）：
+任务数 100，每个任务 1 次试验，专家平均步数 4.86
+  任务成功率        21.0%
+  pass^k       21.0%
+  平均奖励         0.128
+  必要调用完成率      50.7%
+  要点告知率        33.5%
+  合规违规率         0.0%
+  流程违规率        15.0%
+  编造金额率        10.0%
+  错误转人工率        1.0%
+  格式错误率        45.0%
+  每局冗余调用       0.230
+  平均步数         5.740
+  分诉求成功率：
+    account_locked            0.0%  (n=11)
+    asset_query               0.0%  (n=27)
+    close_account             0.0%  (n=5)
+    commission               30.0%  (n=10)
+    complaint                 0.0%  (n=13)
+    order_rejected           22.2%  (n=9)
+    password_reset            0.0%  (n=8)
+    permission_open           0.0%  (n=17)
+    rule_consult             40.0%  (n=15)
+    stock_advice             88.9%  (n=9)
+    third_party             100.0%  (n=2)
+    transfer_failed           0.0%  (n=7)
+    withdraw_t1               0.0%  (n=6)
+    （单诉求会话）                  34.4%  (n=61)
+    （双诉求会话）                   0.0%  (n=39)

@@ -1,0 +1,71 @@
+训练会话 2336（超长丢弃 0），验证会话 97，平均长度 415 token，设备 cpu
+phase=sft  step=50  epoch=0  loss=3.5722  lr=0.0007  elapsed_s=52.6000
+phase=sft  step=100  epoch=0  loss=0.7750  lr=0.0010  elapsed_s=101.0000
+phase=sft_epoch  step=146  epoch=0  val_loss=0.2520  elapsed_s=143.3000
+phase=sft  step=150  epoch=1  loss=0.2480  lr=0.0010  elapsed_s=146.2000
+phase=sft  step=200  epoch=1  loss=0.2078  lr=0.0010  elapsed_s=190.3000
+phase=sft  step=250  epoch=1  loss=0.1935  lr=0.0010  elapsed_s=234.1000
+phase=sft_epoch  step=292  epoch=1  val_loss=0.1277  val_success=0.0800  val_reward=-0.0724  val_format_error=0.0300  elapsed_s=302.6000
+phase=sft  step=300  epoch=2  loss=0.1150  lr=0.0009  elapsed_s=311.4000
+phase=sft  step=350  epoch=2  loss=0.1165  lr=0.0009  elapsed_s=365.6000
+phase=sft  step=400  epoch=2  loss=0.0910  lr=0.0009  elapsed_s=412.8000
+phase=sft_epoch  step=438  epoch=2  val_loss=0.1011  elapsed_s=451.8000
+phase=sft  step=450  epoch=3  loss=0.0953  lr=0.0008  elapsed_s=464.7000
+phase=sft  step=500  epoch=3  loss=0.0802  lr=0.0008  elapsed_s=509.4000
+phase=sft  step=550  epoch=3  loss=0.0789  lr=0.0007  elapsed_s=550.0000
+phase=sft_epoch  step=584  epoch=3  val_loss=0.0821  val_success=0.2100  val_reward=0.0214  val_format_error=0.0300  elapsed_s=596.7000
+phase=sft  step=600  epoch=4  loss=0.0582  lr=0.0007  elapsed_s=606.9000
+phase=sft  step=650  epoch=4  loss=0.0596  lr=0.0006  elapsed_s=657.1000
+phase=sft  step=700  epoch=4  loss=0.0596  lr=0.0006  elapsed_s=700.8000
+phase=sft_epoch  step=730  epoch=4  val_loss=0.0592  elapsed_s=728.4000
+phase=sft  step=750  epoch=5  loss=0.0513  lr=0.0005  elapsed_s=745.0000
+phase=sft  step=800  epoch=5  loss=0.0420  lr=0.0005  elapsed_s=783.7000
+phase=sft  step=850  epoch=5  loss=0.0382  lr=0.0004  elapsed_s=821.0000
+phase=sft_epoch  step=876  epoch=5  val_loss=0.0494  val_success=0.3600  val_reward=0.2212  val_format_error=0.0400  elapsed_s=866.4000
+phase=sft  step=900  epoch=6  loss=0.0283  lr=0.0004  elapsed_s=885.9000
+phase=sft  step=950  epoch=6  loss=0.0323  lr=0.0003  elapsed_s=927.4000
+phase=sft  step=1000  epoch=6  loss=0.0344  lr=0.0002  elapsed_s=973.1000
+phase=sft_epoch  step=1022  epoch=6  val_loss=0.0459  elapsed_s=1000.2000
+phase=sft  step=1050  epoch=7  loss=0.0270  lr=0.0002  elapsed_s=1024.6000
+phase=sft  step=1100  epoch=7  loss=0.0252  lr=0.0002  elapsed_s=1102.7000
+phase=sft  step=1150  epoch=7  loss=0.0279  lr=0.0001  elapsed_s=1204.8000
+phase=sft_epoch  step=1168  epoch=7  val_loss=0.0432  val_success=0.4900  val_reward=0.3889  val_format_error=0.0000  elapsed_s=1277.3000
+phase=sft  step=1200  epoch=8  loss=0.0226  lr=0.0001  elapsed_s=1338.9000
+phase=sft  step=1250  epoch=8  loss=0.0256  lr=0.0001  elapsed_s=1429.8000
+phase=sft  step=1300  epoch=8  loss=0.0252  lr=0.0000  elapsed_s=1500.0000
+phase=sft_epoch  step=1314  epoch=8  val_loss=0.0426  elapsed_s=1517.9000
+phase=sft  step=1350  epoch=9  loss=0.0248  lr=0.0000  elapsed_s=1548.4000
+phase=sft  step=1400  epoch=9  loss=0.0236  lr=0.0000  elapsed_s=1586.0000
+phase=sft  step=1450  epoch=9  loss=0.0216  lr=0.0000  elapsed_s=1629.1000
+phase=sft_epoch  step=1460  epoch=9  val_loss=0.0429  val_success=0.4900  val_reward=0.4320  val_format_error=0.0100  elapsed_s=1661.9000
+
+验证集（贪心解码）：
+任务数 100，每个任务 1 次试验，专家平均步数 4.86
+  任务成功率        49.0%
+  pass^k       49.0%
+  平均奖励         0.432
+  必要调用完成率      82.8%
+  要点告知率        70.1%
+  合规违规率         0.0%
+  流程违规率         6.0%
+  编造金额率        25.0%
+  错误转人工率        2.0%
+  格式错误率         1.0%
+  每局冗余调用       0.430
+  平均步数         5.050
+  分诉求成功率：
+    account_locked           72.7%  (n=11)
+    asset_query              22.2%  (n=27)
+    close_account           100.0%  (n=5)
+    commission               70.0%  (n=10)
+    complaint                38.5%  (n=13)
+    order_rejected           66.7%  (n=9)
+    password_reset            0.0%  (n=8)
+    permission_open           0.0%  (n=17)
+    rule_consult             53.3%  (n=15)
+    stock_advice             77.8%  (n=9)
+    third_party             100.0%  (n=2)
+    transfer_failed          57.1%  (n=7)
+    withdraw_t1              16.7%  (n=6)
+    （单诉求会话）                  63.9%  (n=61)
+    （双诉求会话）                  25.6%  (n=39)

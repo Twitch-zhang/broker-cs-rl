@@ -1,0 +1,98 @@
+phase=eval  iteration=0  val_success=0.4900  val_reward=0.4320  val_steps=5.0500  elapsed_s=21.2000
+phase=grpo_traj  iteration=1  reward=0.2594  reward_max=0.5642  flat_groups=0.1250  success=0.4167  invalid=0.1146  steps=6.2083  loss=0.0935  kl=0.0004  clip_frac=0.0035  grad_norm=0.4601  updated=566  entropy=0.0708  elapsed_s=102.2000
+phase=grpo_traj  iteration=2  reward=0.4397  reward_max=0.8375  flat_groups=0.3125  success=0.5312  invalid=0.0938  steps=4.9896  loss=0.2450  kl=0.0031  clip_frac=0.0010  grad_norm=0.9188  updated=401  entropy=0.0689  elapsed_s=159.9000
+phase=grpo_traj  iteration=3  reward=0.3354  reward_max=0.6363  flat_groups=0.1875  success=0.3542  invalid=0.0417  steps=3.7604  loss=0.0510  kl=0.0018  clip_frac=0.0002  grad_norm=0.5329  updated=313  entropy=0.0726  elapsed_s=204.0000
+phase=grpo_traj  iteration=4  reward=0.5130  reward_max=0.7185  flat_groups=0.2500  success=0.5729  invalid=0.1042  steps=4.9688  loss=0.3654  kl=0.0055  clip_frac=0.0012  grad_norm=4.5749  updated=385  entropy=0.0761  elapsed_s=286.1000
+phase=grpo_traj  iteration=5  reward=0.4324  reward_max=0.7750  flat_groups=0.1875  success=0.4792  invalid=0.0521  steps=5.2188  loss=0.0271  kl=0.0027  clip_frac=0.0002  grad_norm=0.6881  updated=459  entropy=0.0593  elapsed_s=344.4000
+phase=grpo_traj  iteration=6  reward=0.7258  reward_max=0.8792  flat_groups=0.5625  success=0.7500  invalid=0.0521  steps=3.4062  loss=0.2173  kl=0.0025  clip_frac=0.0005  grad_norm=0.6056  updated=195  entropy=0.0537  elapsed_s=383.7000
+phase=grpo_traj  iteration=7  reward=0.6037  reward_max=0.9375  flat_groups=0.3125  success=0.6354  invalid=0.0312  steps=3.7812  loss=0.0931  kl=0.0029  clip_frac=0.0004  grad_norm=0.5087  updated=279  entropy=0.0488  elapsed_s=409.3000
+phase=grpo_traj  iteration=8  reward=0.3565  reward_max=0.6077  flat_groups=0.3125  success=0.5208  invalid=0.0625  steps=5.8125  loss=0.1395  kl=0.0092  clip_frac=0.0019  grad_norm=0.5590  updated=474  entropy=0.0688  elapsed_s=484.2000
+phase=grpo_traj  iteration=9  reward=0.2409  reward_max=0.6488  flat_groups=0.1250  success=0.3750  invalid=0.0833  steps=5.4792  loss=0.1432  kl=0.0095  clip_frac=0.0011  grad_norm=0.7012  updated=474  entropy=0.0680  elapsed_s=575.8000
+phase=grpo_traj  iteration=10  reward=0.3591  reward_max=0.7517  flat_groups=0.3750  success=0.4479  invalid=0.1458  steps=4.4792  loss=0.0975  kl=0.0101  clip_frac=0.0005  grad_norm=0.4760  updated=370  entropy=0.0678  elapsed_s=659.6000
+phase=eval  iteration=10  val_success=0.4800  val_reward=0.4494  val_steps=4.9700  saved=False  elapsed_s=698.3000
+phase=grpo_traj  iteration=11  reward=0.4438  reward_max=0.8188  flat_groups=0.3125  success=0.4792  invalid=0.0833  steps=5.0729  loss=0.1007  kl=0.0131  clip_frac=0.0015  grad_norm=0.6344  updated=421  entropy=0.0713  elapsed_s=801.8000
+phase=grpo_traj  iteration=12  reward=0.3483  reward_max=0.6375  flat_groups=0.1875  success=0.4375  invalid=0.0417  steps=4.3125  loss=0.0883  kl=0.0090  clip_frac=0.0006  grad_norm=0.4832  updated=372  entropy=0.0594  elapsed_s=873.6000
+phase=grpo_traj  iteration=13  reward=0.2496  reward_max=0.5979  flat_groups=0.1875  success=0.3750  invalid=0.0312  steps=4.6042  loss=-0.0230  kl=0.0115  clip_frac=0.0011  grad_norm=0.5242  updated=370  entropy=0.0673  elapsed_s=953.6000
+phase=grpo_traj  iteration=14  reward=0.2449  reward_max=0.5033  flat_groups=0.1250  success=0.3333  invalid=0.1042  steps=5.6667  loss=0.0665  kl=0.0099  clip_frac=0.0008  grad_norm=0.5448  updated=496  entropy=0.0594  elapsed_s=1068.6000
+phase=grpo_traj  iteration=15  reward=0.4062  reward_max=0.6933  flat_groups=0.3125  success=0.5104  invalid=0.0729  steps=4.7396  loss=0.1153  kl=0.0151  clip_frac=0.0012  grad_norm=0.6738  updated=365  entropy=0.0907  elapsed_s=1179.6000
+phase=grpo_traj  iteration=16  reward=0.0431  reward_max=0.4812  flat_groups=0.0000  success=0.1562  invalid=0.1250  steps=5.8125  loss=0.0923  kl=0.0172  clip_frac=0.0024  grad_norm=0.5931  updated=554  entropy=0.0774  elapsed_s=1319.5000
+phase=grpo_traj  iteration=17  reward=0.2884  reward_max=0.6110  flat_groups=0.1250  success=0.3646  invalid=0.0417  steps=5.1354  loss=0.1397  kl=0.0184  clip_frac=0.0014  grad_norm=0.6348  updated=475  entropy=0.0640  elapsed_s=1427.1000
+phase=grpo_traj  iteration=18  reward=0.2528  reward_max=0.5148  flat_groups=0.1875  success=0.3125  invalid=0.0521  steps=5.3438  loss=0.1075  kl=0.0259  clip_frac=0.0021  grad_norm=0.8519  updated=453  entropy=0.0776  elapsed_s=1536.1000
+phase=grpo_traj  iteration=19  reward=0.5027  reward_max=0.7317  flat_groups=0.2500  success=0.5312  invalid=0.0521  steps=3.9375  loss=0.2860  kl=0.0214  clip_frac=0.0004  grad_norm=1.8344  updated=322  entropy=0.0650  elapsed_s=1601.3000
+phase=grpo_traj  iteration=20  reward=0.6544  reward_max=0.8406  flat_groups=0.4375  success=0.6771  invalid=0.0417  steps=4.3750  loss=0.1444  kl=0.0108  clip_frac=0.0006  grad_norm=0.4849  updated=294  entropy=0.0539  elapsed_s=1656.7000
+phase=eval  iteration=20  val_success=0.5000  val_reward=0.4911  val_steps=4.9800  saved=True  elapsed_s=1691.5000
+phase=grpo_traj  iteration=21  reward=0.2286  reward_max=0.5321  flat_groups=0.1250  success=0.3438  invalid=0.0625  steps=5.4271  loss=0.1455  kl=0.0150  clip_frac=0.0008  grad_norm=0.4976  updated=491  entropy=0.0617  elapsed_s=1784.7000
+phase=grpo_traj  iteration=22  reward=0.2857  reward_max=0.6513  flat_groups=0.0000  success=0.3438  invalid=0.0417  steps=5.6250  loss=0.0863  kl=0.0132  clip_frac=0.0010  grad_norm=0.5739  updated=540  entropy=0.0678  elapsed_s=1902.2000
+phase=grpo_traj  iteration=23  reward=0.4489  reward_max=0.8625  flat_groups=0.1875  success=0.4896  invalid=0.0729  steps=4.9583  loss=0.0322  kl=0.0130  clip_frac=0.0005  grad_norm=0.3859  updated=434  entropy=0.0592  elapsed_s=1988.0000
+phase=grpo_traj  iteration=24  reward=0.4009  reward_max=0.6504  flat_groups=0.2500  success=0.4583  invalid=0.0521  steps=5.5417  loss=0.0583  kl=0.0259  clip_frac=0.0006  grad_norm=0.8244  updated=466  entropy=0.0575  elapsed_s=2079.3000
+phase=grpo_traj  iteration=25  reward=0.6130  reward_max=0.7758  flat_groups=0.2500  success=0.6458  invalid=0.0208  steps=3.8542  loss=0.0855  kl=0.0124  clip_frac=0.0000  grad_norm=0.5266  updated=286  entropy=0.0490  elapsed_s=2131.6000
+phase=grpo_traj  iteration=26  reward=0.5873  reward_max=0.7698  flat_groups=0.3125  success=0.6250  invalid=0.0312  steps=3.8333  loss=0.0477  kl=0.0215  clip_frac=0.0012  grad_norm=0.9717  updated=284  entropy=0.0561  elapsed_s=2204.2000
+phase=grpo_traj  iteration=27  reward=0.6720  reward_max=0.9173  flat_groups=0.5000  success=0.6875  invalid=0.0417  steps=4.5625  loss=-0.0010  kl=0.0134  clip_frac=0.0003  grad_norm=0.3846  updated=300  entropy=0.0620  elapsed_s=2305.8000
+phase=grpo_traj  iteration=28  reward=0.3335  reward_max=0.5154  flat_groups=0.1875  success=0.4167  invalid=0.1146  steps=5.0104  loss=0.0802  kl=0.0214  clip_frac=0.0005  grad_norm=0.4980  updated=445  entropy=0.0772  elapsed_s=2415.8000
+phase=grpo_traj  iteration=29  reward=0.6864  reward_max=0.7667  flat_groups=0.4375  success=0.6979  invalid=0.0521  steps=5.2396  loss=0.0007  kl=0.0096  clip_frac=0.0000  grad_norm=0.3725  updated=371  entropy=0.0546  elapsed_s=2507.0000
+phase=grpo_traj  iteration=30  reward=0.5565  reward_max=0.8446  flat_groups=0.2500  success=0.5521  invalid=0.0208  steps=4.0625  loss=0.0803  kl=0.0098  clip_frac=0.0003  grad_norm=0.3859  updated=330  entropy=0.0511  elapsed_s=2558.8000
+phase=eval  iteration=30  val_success=0.5200  val_reward=0.4891  val_steps=5.0200  saved=True  elapsed_s=2597.4000
+phase=grpo_traj  iteration=31  reward=0.3893  reward_max=0.6146  flat_groups=0.2500  success=0.4167  invalid=0.0208  steps=4.5833  loss=-0.1079  kl=0.0162  clip_frac=0.0004  grad_norm=0.5250  updated=350  entropy=0.0546  elapsed_s=2647.6000
+phase=grpo_traj  iteration=32  reward=0.4116  reward_max=0.7715  flat_groups=0.1875  success=0.4271  invalid=0.0417  steps=5.0104  loss=-0.0138  kl=0.0147  clip_frac=0.0005  grad_norm=0.4320  updated=433  entropy=0.0543  elapsed_s=2723.5000
+phase=grpo_traj  iteration=33  reward=0.6416  reward_max=0.7969  flat_groups=0.3125  success=0.6354  invalid=0.0208  steps=3.7396  loss=0.0318  kl=0.0141  clip_frac=0.0002  grad_norm=0.5452  updated=281  entropy=0.0605  elapsed_s=2768.2000
+phase=grpo_traj  iteration=34  reward=0.5090  reward_max=0.6929  flat_groups=0.3750  success=0.6250  invalid=0.0104  steps=4.8542  loss=0.0252  kl=0.0246  clip_frac=0.0005  grad_norm=0.6691  updated=358  entropy=0.0585  elapsed_s=2831.0000
+phase=grpo_traj  iteration=35  reward=0.3589  reward_max=0.6981  flat_groups=0.0625  success=0.3958  invalid=0.0938  steps=4.8854  loss=0.1619  kl=0.0330  clip_frac=0.0010  grad_norm=0.7116  updated=457  entropy=0.0679  elapsed_s=2929.4000
+phase=grpo_traj  iteration=36  reward=0.5133  reward_max=0.7819  flat_groups=0.3125  success=0.5521  invalid=0.0521  steps=4.8333  loss=0.1274  kl=0.0380  clip_frac=0.0026  grad_norm=1.8852  updated=392  entropy=0.0753  elapsed_s=3017.7000
+phase=grpo_traj  iteration=37  reward=0.3186  reward_max=0.6452  flat_groups=0.2500  success=0.3958  invalid=0.0417  steps=5.5417  loss=0.0260  kl=0.0194  clip_frac=0.0004  grad_norm=0.3599  updated=436  entropy=0.0594  elapsed_s=3137.8000
+phase=grpo_traj  iteration=38  reward=0.3529  reward_max=0.6794  flat_groups=0.1875  success=0.3854  invalid=0.0833  steps=5.9375  loss=0.0416  kl=0.0186  clip_frac=0.0007  grad_norm=0.3690  updated=510  entropy=0.0569  elapsed_s=3305.9000
+phase=grpo_traj  iteration=39  reward=0.2424  reward_max=0.5883  flat_groups=0.1875  success=0.3333  invalid=0.1146  steps=6.1250  loss=0.1068  kl=0.0277  clip_frac=0.0011  grad_norm=0.6305  updated=546  entropy=0.0778  elapsed_s=3437.5000
+phase=grpo_traj  iteration=40  reward=0.5910  reward_max=0.8506  flat_groups=0.4375  success=0.6354  invalid=0.0417  steps=4.7917  loss=0.0463  kl=0.0214  clip_frac=0.0002  grad_norm=0.4700  updated=316  entropy=0.0625  elapsed_s=3521.1000
+phase=eval  iteration=40  val_success=0.4700  val_reward=0.4722  val_steps=4.9800  saved=False  elapsed_s=3552.8000
+phase=grpo_traj  iteration=41  reward=0.1606  reward_max=0.4585  flat_groups=0.1875  success=0.2604  invalid=0.0938  steps=5.0312  loss=0.1141  kl=0.0345  clip_frac=0.0009  grad_norm=0.7475  updated=425  entropy=0.0915  elapsed_s=3620.0000
+phase=grpo_traj  iteration=42  reward=0.4176  reward_max=0.6490  flat_groups=0.3125  success=0.4688  invalid=0.0312  steps=4.6146  loss=0.0683  kl=0.0216  clip_frac=0.0009  grad_norm=0.4464  updated=377  entropy=0.0616  elapsed_s=3675.6000
+phase=grpo_traj  iteration=43  reward=0.2948  reward_max=0.5750  flat_groups=0.2500  success=0.3438  invalid=0.0312  steps=5.0417  loss=0.0613  kl=0.0335  clip_frac=0.0008  grad_norm=0.5469  updated=418  entropy=0.0630  elapsed_s=3786.9000
+phase=grpo_traj  iteration=44  reward=0.4932  reward_max=0.6733  flat_groups=0.2500  success=0.5000  invalid=0.0417  steps=4.7604  loss=-0.0074  kl=0.0180  clip_frac=0.0006  grad_norm=0.4645  updated=403  entropy=0.0679  elapsed_s=3892.4000
+phase=grpo_traj  iteration=45  reward=0.7026  reward_max=0.9038  flat_groups=0.6250  success=0.7292  invalid=0.0208  steps=3.7188  loss=0.0142  kl=0.0201  clip_frac=0.0000  grad_norm=0.4150  updated=189  entropy=0.0677  elapsed_s=3958.4000
+phase=grpo_traj  iteration=46  reward=0.1297  reward_max=0.4258  flat_groups=0.1875  success=0.2500  invalid=0.0625  steps=5.7083  loss=0.0709  kl=0.0392  clip_frac=0.0021  grad_norm=0.8227  updated=500  entropy=0.0813  elapsed_s=4060.3000
+phase=grpo_traj  iteration=47  reward=0.5622  reward_max=0.7681  flat_groups=0.2500  success=0.5625  invalid=0.0208  steps=4.8542  loss=-0.0464  kl=0.0350  clip_frac=0.0003  grad_norm=0.3993  updated=394  entropy=0.0435  elapsed_s=4175.6000
+phase=grpo_traj  iteration=48  reward=0.5239  reward_max=0.8329  flat_groups=0.2500  success=0.5208  invalid=0.0208  steps=4.4792  loss=-0.0143  kl=0.0313  clip_frac=0.0006  grad_norm=0.6140  updated=358  entropy=0.0680  elapsed_s=4275.1000
+phase=grpo_traj  iteration=49  reward=0.4553  reward_max=0.6912  flat_groups=0.1875  success=0.4688  invalid=0.0417  steps=4.1875  loss=-0.0153  kl=0.0290  clip_frac=0.0000  grad_norm=0.4632  updated=342  entropy=0.0710  elapsed_s=4349.3000
+phase=grpo_traj  iteration=50  reward=0.5349  reward_max=0.7923  flat_groups=0.1875  success=0.5417  invalid=0.0104  steps=4.4896  loss=0.1193  kl=0.0221  clip_frac=0.0004  grad_norm=0.4183  updated=395  entropy=0.0597  elapsed_s=4439.8000
+phase=eval  iteration=50  val_success=0.4700  val_reward=0.4846  val_steps=4.8700  saved=False  elapsed_s=4478.4000
+phase=grpo_traj  iteration=51  reward=0.3197  reward_max=0.5406  flat_groups=0.1250  success=0.2708  invalid=0.0417  steps=5.0729  loss=-0.0636  kl=0.0254  clip_frac=0.0006  grad_norm=0.5629  updated=415  entropy=0.0554  elapsed_s=4553.9000
+phase=grpo_traj  iteration=52  reward=0.4239  reward_max=0.5744  flat_groups=0.2500  success=0.4167  invalid=0.0521  steps=5.1667  loss=0.0341  kl=0.0188  clip_frac=0.0003  grad_norm=0.4090  updated=436  entropy=0.0533  elapsed_s=4669.5000
+phase=grpo_traj  iteration=53  reward=0.6439  reward_max=0.8687  flat_groups=0.3125  success=0.6146  invalid=0.0208  steps=4.6562  loss=0.0388  kl=0.0157  clip_frac=0.0002  grad_norm=0.4429  updated=315  entropy=0.0488  elapsed_s=4815.2000
+phase=grpo_traj  iteration=54  reward=0.4028  reward_max=0.6133  flat_groups=0.2500  success=0.4167  invalid=0.0625  steps=5.6875  loss=0.0687  kl=0.0274  clip_frac=0.0004  grad_norm=0.4093  updated=465  entropy=0.0629  elapsed_s=4930.2000
+phase=grpo_traj  iteration=55  reward=0.3915  reward_max=0.7133  flat_groups=0.2500  success=0.3646  invalid=0.0729  steps=5.9583  loss=0.0236  kl=0.0298  clip_frac=0.0004  grad_norm=0.3932  updated=494  entropy=0.0674  elapsed_s=5054.2000
+phase=grpo_traj  iteration=56  reward=0.5305  reward_max=0.7625  flat_groups=0.1875  success=0.5312  invalid=0.0521  steps=4.9792  loss=0.0241  kl=0.0372  clip_frac=0.0002  grad_norm=0.5732  updated=430  entropy=0.0689  elapsed_s=5141.7000
+phase=grpo_traj  iteration=57  reward=0.4992  reward_max=0.6408  flat_groups=0.3750  success=0.5521  invalid=0.0625  steps=4.8854  loss=0.0604  kl=0.0261  clip_frac=0.0006  grad_norm=0.4135  updated=365  entropy=0.0592  elapsed_s=5232.9000
+phase=grpo_traj  iteration=58  reward=0.5058  reward_max=0.7935  flat_groups=0.2500  success=0.4792  invalid=0.0417  steps=5.4688  loss=0.0216  kl=0.0345  clip_frac=0.0002  grad_norm=0.5939  updated=435  entropy=0.0598  elapsed_s=5362.5000
+phase=grpo_traj  iteration=59  reward=0.6631  reward_max=0.8385  flat_groups=0.3750  success=0.6458  invalid=0.0729  steps=4.8854  loss=-0.0221  kl=0.0218  clip_frac=0.0004  grad_norm=0.4001  updated=379  entropy=0.0488  elapsed_s=5448.3000
+phase=grpo_traj  iteration=60  reward=0.3742  reward_max=0.6937  flat_groups=0.2500  success=0.3958  invalid=0.0729  steps=4.4688  loss=-0.0184  kl=0.0276  clip_frac=0.0007  grad_norm=0.4501  updated=399  entropy=0.0702  elapsed_s=5519.3000
+phase=eval  iteration=60  val_success=0.4800  val_reward=0.5010  val_steps=4.8700  saved=False  elapsed_s=5563.6000
+
+验证集最优（第 30 轮，贪心解码）：
+任务数 100，每个任务 1 次试验，专家平均步数 4.86
+  任务成功率        52.0%
+  pass^k       52.0%
+  平均奖励         0.489
+  必要调用完成率      85.6%
+  要点告知率        71.5%
+  合规违规率         0.0%
+  流程违规率         6.0%
+  编造金额率        22.0%
+  错误转人工率        0.0%
+  格式错误率         0.0%
+  每局冗余调用       0.360
+  平均步数         5.020
+  分诉求成功率：
+    account_locked           72.7%  (n=11)
+    asset_query              18.5%  (n=27)
+    close_account           100.0%  (n=5)
+    commission               50.0%  (n=10)
+    complaint                53.8%  (n=13)
+    order_rejected           66.7%  (n=9)
+    password_reset           50.0%  (n=8)
+    permission_open           5.9%  (n=17)
+    rule_consult             60.0%  (n=15)
+    stock_advice             77.8%  (n=9)
+    third_party             100.0%  (n=2)
+    transfer_failed          57.1%  (n=7)
+    withdraw_t1              16.7%  (n=6)
+    （单诉求会话）                  65.6%  (n=61)
+    （双诉求会话）                  30.8%  (n=39)

@@ -1,0 +1,24 @@
+{'vocab_size': 3058, 'parameters': 4982528}
+抄写预训练  step=0  digit_acc=0.000
+抄写预训练  step=100  loss=3.7497  digit_acc=0.090  synthetic_digit_acc=0.125
+抄写预训练  step=200  loss=1.4916  digit_acc=0.072  synthetic_digit_acc=0.127
+抄写预训练  step=300  loss=1.0650  digit_acc=0.070  synthetic_digit_acc=0.179
+抄写预训练  step=400  loss=1.1026  digit_acc=0.139  synthetic_digit_acc=0.226
+抄写预训练  step=500  loss=1.0058  digit_acc=0.183  synthetic_digit_acc=0.249
+抄写预训练  step=600  loss=1.1076  digit_acc=0.243  synthetic_digit_acc=0.273
+抄写预训练  step=700  loss=1.1389  digit_acc=0.331  synthetic_digit_acc=0.317
+抄写预训练  step=800  loss=1.0233  digit_acc=0.478  synthetic_digit_acc=0.407
+抄写预训练  step=900  loss=0.8583  digit_acc=0.560  synthetic_digit_acc=0.454
+抄写预训练  step=1000  loss=0.6929  digit_acc=0.607  synthetic_digit_acc=0.445
+抄写预训练  step=1100  loss=0.6127  digit_acc=0.676  synthetic_digit_acc=0.516
+抄写预训练  step=1200  loss=0.5451  digit_acc=0.713  synthetic_digit_acc=0.561
+抄写预训练  step=1300  loss=0.4882  digit_acc=0.756  synthetic_digit_acc=0.591
+抄写预训练  step=1400  loss=0.4338  digit_acc=0.775  synthetic_digit_acc=0.628
+抄写预训练  step=1500  loss=0.4117  digit_acc=0.786  synthetic_digit_acc=0.658
+抄写预训练  step=1600  loss=0.3896  digit_acc=0.813  synthetic_digit_acc=0.673
+抄写预训练  step=1700  loss=0.3637  digit_acc=0.821  synthetic_digit_acc=0.681
+抄写预训练  step=1800  loss=0.3676  digit_acc=0.829  synthetic_digit_acc=0.684
+抄写预训练  step=1900  loss=0.3497  digit_acc=0.833  synthetic_digit_acc=0.691
+抄写预训练  step=2000  loss=0.3415  digit_acc=0.834  synthetic_digit_acc=0.697
+{'digit_accuracy': 0.8339556336481441, 'steps': 2000}
+elapsed 1615.8

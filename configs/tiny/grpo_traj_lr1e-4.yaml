@@ -1,0 +1,30 @@
+# 多轮 GRPO 的对照实验：只把学习率从 3e-5 提高到 1e-4，其余与 grpo_traj.yaml 完全相同。
+# 动机和结果见 docs/04-实验记录.md。
+mode: traj
+model: outputs/tiny/sft
+output_dir: outputs/tiny/grpo_traj_lr1e-4
+data_dir: data/v1
+prompt_style: compact
+device: cpu                # 只在 CPU 上验证过
+
+iterations: 60
+batch_groups: 16
+group_size: 6
+temperature: 1.0
+max_new_tokens: 160
+max_steps: 20
+gen_batch_size: 96
+
+lr: 1.0e-4
+ppo_epochs: 1
+minibatch_size: 64
+clip_eps: 0.2
+kl_beta: 0.02
+adv_norm: std
+adv_min_std: 0.05
+loss_agg: token_mean
+grad_clip: 1.0
+
+eval_every: 10
+eval_tasks: 100
+seed: 0

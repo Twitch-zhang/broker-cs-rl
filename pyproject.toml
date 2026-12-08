@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "broker-cs-rl"
+version = "0.1.0"
+description = "券商客服场景的强化学习后训练：模拟环境、数据管线、SFT 与多轮 GRPO"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.4",
+    "transformers>=4.51,<5",
+    "tokenizers>=0.20",
+    "peft>=0.14",
+]
+test = ["pytest>=8,<10", "ruff>=0.6"]
+
+[project.scripts]
+broker-rl = "broker_rl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["slow: 需要 torch 并实际训练微型模型的测试"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,36 @@
+phase=eval  iteration=0  val_success=0.4900  val_reward=0.4320  val_steps=5.0500  elapsed_s=20.6000
+phase=grpo_step  iteration=1  reward=0.8893  reward_max=0.9792  flat_groups=0.7500  invalid=0.0035  loss=0.0237  kl=0.0000  clip_frac=0.0002  grad_norm=1.8118  updated=72  entropy=0.0745  elapsed_s=42.8000
+phase=grpo_step  iteration=2  reward=0.7753  reward_max=0.9396  flat_groups=0.6458  invalid=0.0208  loss=-0.0170  kl=0.0003  clip_frac=0.0000  grad_norm=0.6316  updated=98  entropy=0.0684  elapsed_s=68.2000
+phase=eval  iteration=2  val_success=0.4900  val_reward=0.4451  val_steps=5.0900  saved=True  elapsed_s=96.2000
+
+验证集最优（第 2 轮，贪心解码）：
+任务数 100，每个任务 1 次试验，专家平均步数 4.86
+  任务成功率        49.0%
+  pass^k       49.0%
+  平均奖励         0.445
+  必要调用完成率      83.2%
+  要点告知率        70.6%
+  合规违规率         0.0%
+  流程违规率         6.0%
+  编造金额率        22.0%
+  错误转人工率        2.0%
+  格式错误率         1.0%
+  每局冗余调用       0.440
+  平均步数         5.090
+  分诉求成功率：
+    account_locked           72.7%  (n=11)
+    asset_query              22.2%  (n=27)
+    close_account           100.0%  (n=5)
+    commission               70.0%  (n=10)
+    complaint                38.5%  (n=13)
+    order_rejected           66.7%  (n=9)
+    password_reset            0.0%  (n=8)
+    permission_open           0.0%  (n=17)
+    rule_consult             53.3%  (n=15)
+    stock_advice             77.8%  (n=9)
+    third_party             100.0%  (n=2)
+    transfer_failed          57.1%  (n=7)
+    withdraw_t1              16.7%  (n=6)
+    （单诉求会话）                  63.9%  (n=61)
+    （双诉求会话）                  25.6%  (n=39)
+PYTHONPATH=src python3 -m broker_rl grpo --config   148.38s user 58.79s system 212% cpu 1:37.50 total

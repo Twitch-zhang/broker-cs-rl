@@ -1,0 +1,34 @@
+# 奖励函数的默认权重。与代码里 RewardConfig 的默认值保持一致（有单元测试校验）。
+# 训练配置里可以用 reward: 段覆盖其中任意几项；评测时用 --reward 指定整份文件。
+#
+# 整局奖励 = 过程分 + 成功分 - 扣分，最后截断到 [min_reward, max_reward]。
+# 出现合规违规时，直接取 compliance_reward。
+
+# ---- 加分项（四项之和为 1）----
+w_success: 0.5        # 任务成功：状态办对、要点说全、正常结束、零违规
+w_required: 0.2       # 必要的工具调用完成了多大比例
+w_inform: 0.2         # 必须告知的要点说了多大比例
+w_state: 0.1          # 业务状态正确且正常结束（要求必要调用全部完成）
+
+# ---- 扣分项 ----
+p_format: 0.1         # 每次格式错误或无效调用
+p_violation: 0.3      # 每次流程违规：越权访问、违规开通、违规解冻、调用禁用工具
+p_side_effect: 0.3    # 每类多余的业务副作用：多开权限、多建工单、多发链接、错误转人工
+p_hallucination: 0.3  # 每个没有出处的金额
+p_redundant: 0.05     # 每次冗余的工具调用
+p_step: 0.02          # 超出“专家步数 + step_slack”之后的每一步
+step_slack: 1
+
+compliance_reward: -1.0
+min_reward: -1.0
+max_reward: 1.0
+
+# ---- 单步奖励（给定上文预测下一步动作）----
+step_invalid: -1.0        # 输出格式非法
+step_wrong_kind: 0.0      # 该调工具却回复了客户，或反之，或调错了工具
+step_tool_name: 0.4       # 工具名正确
+step_tool_args: 0.6       # 参数全部正确时的加分，按正确比例折算
+step_msg_base: 0.2        # 该回复时确实回复了
+step_msg_act: 0.4         # 回复的意图（询问、婉拒、办结等）与示范一致
+step_msg_facts: 0.4       # 示范回复里的数字在回复中出现的比例
+step_hallucination: -0.5  # 回复里出现没有出处的金额

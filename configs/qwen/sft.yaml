@@ -1,0 +1,33 @@
+# Qwen2.5-1.5B-Instruct 监督微调（LoRA + 显存优化）。需要单张 24GB+ GPU。
+model: Qwen/Qwen2.5-1.5B-Instruct     # 可改为本地权重路径
+output_dir: outputs/qwen/sft
+data_dir: data/v2
+prompt_style: full                    # 完整业务规程 + 14 个工具定义
+
+lora:
+  r: 32
+  alpha: 64
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+gradient_checkpointing: true
+# 显卡支持 flash-attn 时可设为 flash_attention_2，否则注释掉走 PyTorch SDPA
+attn_implementation: sdpa
+
+epochs: 3
+batch_size: 2
+grad_accum_steps: 8                   # 等效批大小 16
+lr: 1.0e-4
+weight_decay: 0.0
+warmup_ratio: 0.05
+grad_clip: 1.0
+max_length: 4096
+
+max_new_tokens: 256
+max_steps: 20
+eval_tasks: 200
+eval_every_epochs: 1
+eval_batch_size: 16
+save_best: true
+log_every: 20
+seed: 0

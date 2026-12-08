@@ -1,0 +1,29 @@
+# 微型模型的单步 GRPO：给定历史会话的上文，预测下一步动作。不需要模拟器。
+mode: step
+model: outputs/tiny/sft
+output_dir: outputs/tiny/grpo_step
+data_dir: data/v1
+prompt_style: compact
+device: cpu                # 只在 CPU 上验证过
+
+iterations: 60
+batch_groups: 48           # 每轮抽多少个上文
+group_size: 6              # 每个上文采样多少个候选动作
+temperature: 1.0
+max_new_tokens: 160
+gen_batch_size: 96
+
+lr: 3.0e-5                 # 比 SFT 小一个数量级以上：强化学习的梯度噪声大
+ppo_epochs: 1
+minibatch_size: 64
+clip_eps: 0.2
+kl_beta: 0.02              # 对 SFT 策略的 KL 约束，防止为了奖励把话说得面目全非
+adv_norm: std
+adv_min_std: 0.05
+loss_agg: token_mean
+grad_clip: 1.0
+
+max_steps: 20
+eval_every: 10
+eval_tasks: 100
+seed: 0

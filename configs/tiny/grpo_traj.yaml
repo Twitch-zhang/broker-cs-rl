@@ -1,0 +1,29 @@
+# 微型模型的多轮 GRPO：同一个任务在环境里完整跑 G 局，按整局结果打分。
+mode: traj
+model: outputs/tiny/grpo_step     # 接在单步 GRPO 之后；也可以直接接 outputs/tiny/sft
+output_dir: outputs/tiny/grpo_traj
+data_dir: data/v1
+prompt_style: compact
+device: cpu                # 只在 CPU 上验证过
+
+iterations: 60
+batch_groups: 16           # 每轮抽多少个任务
+group_size: 6              # 每个任务跑多少局
+temperature: 1.0
+max_new_tokens: 160
+max_steps: 20
+gen_batch_size: 96
+
+lr: 3.0e-5
+ppo_epochs: 1
+minibatch_size: 64
+clip_eps: 0.2
+kl_beta: 0.02
+adv_norm: std
+adv_min_std: 0.05
+loss_agg: token_mean
+grad_clip: 1.0
+
+eval_every: 10
+eval_tasks: 100
+seed: 0
